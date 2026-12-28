@@ -14,7 +14,7 @@
     "axios": "latest",
     "lottie-web": "latest",
     "lucide-react": "latest",
-    "next": "16.0.1",
+    "next": "16.5.2",
     "nodemailer": "latest",
     "react": "19.2.0",
     "react-dom": "19.2.0",
