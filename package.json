@@ -1,0 +1,36 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "axios": "latest",
+    "lottie-web": "latest",
+    "lucide-react": "latest",
+    "next": "16.0.1",
+    "nodemailer": "latest",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "latest",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.188.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.0.1",
+    "sass": "latest",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}

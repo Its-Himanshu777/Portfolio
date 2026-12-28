@@ -1,0 +1,13 @@
+.git
+.gitignore
+node_modules
+.next
+out
+.env
+.env*.local
+npm-debug.log*
+.pnpm-debug.log*
+README.md
+Dockerfile
+docker-compose.yml
+.dockerignore
